@@ -1,0 +1,1 @@
+Guess My Number is a game made with HTML, CSS and JS. as the name states the player must guess the hidden number between 1 and 20. The socre in this game is the number of tries you have in order to find the hidden number and the less tries you have the higher is your Highscore.
